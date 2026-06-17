@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.db
+*.mp4
+*.whl
+*.dat
+*.zip
+*.rar
+archive/
+Driver Drowsiness Dataset/
+models/*.pt
+models/*.pth
+models/*.pkl
