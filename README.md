@@ -21,6 +21,18 @@ While I was in a trip last year, I noticed many road accidents and Drowsy drivin
 
 ---
 
+## Requirements 
+torch==2.2.2
+Flask==3.0.3
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+imutils==0.5.4
+mediapipe==0.10.30
+gunicorn==22.0.0
+
+---
+
 ## Tech Stack
 
 - **Backend:** Python 3.10, Flask
